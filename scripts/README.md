@@ -57,7 +57,7 @@ sudo bash ./chk-cve.sh
 Or run a pinned revision directly:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/kopernix/server-utils/<COMMIT>/scripts/chk-cve.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/kopernix/server-utils/a8fb84e/scripts/chk-cve.sh | sudo bash
 ```
 
 It covers:
@@ -93,7 +93,7 @@ sudo bash ./chk-cve-2026nov.sh
 Or run a pinned revision directly:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/kopernix/server-utils/<COMMIT>/scripts/chk-cve-2026nov.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/kopernix/server-utils/a8fb84e/scripts/chk-cve-2026nov.sh | sudo bash
 ```
 
 The script compares installed PHP, nginx, and Apache versions against the fixed upstream releases. When a version is older, it looks for the CVE identifiers in the Debian package changelog to detect distribution backports. It also reports services still running with replaced binaries or modules, and whether Apache has HTTP/2 enabled.

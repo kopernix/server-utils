@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # chk-cve.sh - SOLO LECTURA. Comprueba CVE de PHP, nginx y Apache en el host y en contenedores Docker.
-# Uso (root): curl -fsSL https://raw.githubusercontent.com/kopernix/server-utils/<COMMIT>/scripts/chk-cve.sh | sudo bash
+# Uso (root): curl -fsSL https://raw.githubusercontent.com/kopernix/server-utils/a8fb84e/scripts/chk-cve.sh | sudo bash
 # Cubre: PHP (oct+nov 2026)
 #        nginx: nginx2root (18/11/2026, fix 1.30.7/1.31.9) + actualización 09/12/2026 (fix 1.30.9/1.31.11)
 #        Apache: CVE-2026-119618 (11/11/2026, fix 2.4.71) + 14 CVE de 2.4.72 (09/12/2026, crítico CVE-2026-137827)
